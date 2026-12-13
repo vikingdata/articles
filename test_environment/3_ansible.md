@@ -15,10 +15,13 @@ locally which makes it insecure. Use this in all "test_environment" passwords cr
 <a name=i></a> Installing ansible
 -----
 ```
+cd
+
 pip install --upgrade pip
 pip install ansible
 
+rm -f install_test_env.sh
+wget https://raw.githubusercontent.com/vikingdata/articles/refs/heads/main/test_environment/ansible_test_env/install_test_env.sh 
 
-test_environment/ansible_test_env
 
 ```

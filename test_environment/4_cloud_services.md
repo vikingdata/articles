@@ -1,7 +1,16 @@
-Installing Cloud Services on Test Environment
+3BInstalling Cloud Services on Test Environment
 ==============================
 
 NOT DONE
+
+First off, I am only going to list services that are 100% free, free below a certain amount
+of usage or storage,
+free by recreating the service with the same email, or in rare cases it is incredibly cheap
+(like S3 and Aurora Serverless) if you make sure you don't use many services or use much storage. 
+The point is you want to test or learn things
+and often you may want to come back to it months later. You don't want to worry about
+hidden expenses. Being required to give a credit card or something similar mostly is mostly a
+ no no. 
 
 _**by Mark Nielsen
 Original Copyright November 2026**_
@@ -54,4 +63,9 @@ Original Copyright November 2026**_
 * * *
 <a name=ds></a>Snowflake
 -----
+The snowflake trials are at 30 days or until your free credits run out. It doesn't appear to
+be any limitation at destroying your account and creating a new one with the same email address.
+If you are just using it for testing purposes, be honest, you could do this a lot. 
 
+Links
+* [Setup Snowflake free trail](https://signup.snowflake.3pcom/)

@@ -1,0 +1,17 @@
+# Database name -> systemd unit
+# Used by db_control.sh (default location: /testenv/databases_startstop.yaml).
+# Names on the left are what you pass on the command line, e.g.
+#   db_control.sh start mysql,postgresql-wal
+---
+databases:
+  mysql: testenv-mysql.service
+  postgresql-wal: testenv-postgresql-wal.service
+  postgresql-rep: testenv-postgresql-rep.service
+  mssql: testenv-mssql.service
+  mongodb: testenv-mongodb.service
+  tidb: testenv-tidb.service
+  yugabytedb: testenv-yugabytedb.service
+  cockroachdb: testenv-cockroachdb.service
+  oracle: testenv-oracle.service
+  percona-cluster: testenv-percona-cluster.service
+  mariadb-innodb-cluster: mariadb-innodb-cluster.service

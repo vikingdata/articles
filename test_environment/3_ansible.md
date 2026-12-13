@@ -19,4 +19,6 @@ pip install --upgrade pip
 pip install ansible
 
 
+test_environment/ansible_test_env
+
 ```

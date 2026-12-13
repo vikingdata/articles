@@ -16,9 +16,8 @@ locally which makes it insecure. Use this in all "test_environment" passwords cr
 -----
 ```
 cd
-
-pip install --upgrade pip
-pip install ansible
+sudo apt-get update
+sudo apt-get install --only-upgrade python3-pip
 
 rm -f install_test_env.sh
 wget https://raw.githubusercontent.com/vikingdata/articles/refs/heads/main/test_environment/ansible_test_env/install_test_env.sh 
